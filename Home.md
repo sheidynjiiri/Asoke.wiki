@@ -5,5 +5,6 @@ this wiki page describe the Asoke Project, the technical road map and the Docume
 ### Menu
 [Introduction](#)  
 [The Asoke Project](#)  
+[Functionality](#)  
 [Technical Documentation](#)  
 [Product Road Map](#)  
