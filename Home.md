@@ -1,6 +1,6 @@
 # Welcome to the Asoke wiki!
 
-this wiki page describe the Asoke Project, the technical road map and the Documentation of Asoke Project
+This wiki page describes the Asoke Project, the technical road map and the Documentation of Asoke Project
 
 ### Menu
 [Introduction](#)  
